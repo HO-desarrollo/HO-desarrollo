@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner_ho.jpg" alt="Hernán Ocazionez y CIA S.A.S. — Desarrollo TI" width="100%" />
+  <img src="./banner_ho.jpg?v=2" alt="Hernán Ocazionez y CIA S.A.S. — Desarrollo TI" width="100%" />
 </div>
 
 <br />
